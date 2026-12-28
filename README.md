@@ -24,7 +24,7 @@ My work covers frontend interfaces, backend services, database integration, auth
 
 ## Technology Stack
 
-The languages below are the primary languages GitHub currently detects across my application repositories. The frameworks and tools are included because they appear in project source files or dependency manifests.
+GitHub currently identifies **PHP, JavaScript, and TypeScript** as the primary languages across my application repositories. HTML, CSS, and SQL also appear in the project code. Frameworks and tools are listed because they appear in source files or dependency manifests.
 
 ### Programming Languages
 
