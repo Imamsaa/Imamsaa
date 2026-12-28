@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Imamsaa/Imamsaa/main/assets/profile-banner.svg" alt="Imam Safi'i — ICT Educator and Web Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/Imamsaa/Imamsaa/main/assets/profile-banner.svg" alt="Imam Safi'i — Web Developer" width="100%" />
 
 <p>
   <a href="#about">About</a> ·
-  <a href="#current-focus">Current Focus</a> ·
-  <a href="#four-month-roadmap">4-Month Roadmap</a> ·
+  <a href="#technology-stack">Technology Stack</a> ·
+  <a href="#selected-projects">Projects</a> ·
+  <a href="#four-month-learning-roadmap">Learning Roadmap</a> ·
   <a href="#contact">Contact</a>
 </p>
 
@@ -15,99 +16,178 @@
 
 ## About
 
-I’m an **ICT educator based in Central Java, Indonesia**, building toward a professional career in web development.
+I'm **Imam Safi'i**, an ICT educator and web developer from Central Java, Indonesia. I build web applications and APIs, with hands-on projects across PHP, JavaScript, and TypeScript.
 
-Teaching has trained me to break complex ideas into smaller steps, communicate clearly, and think about how people actually use digital tools. I’m bringing that mindset into software development while strengthening my programming fundamentals and building projects I can explain from the ground up.
+My work covers frontend interfaces, backend services, database integration, authentication, and third-party services. I enjoy turning practical requirements into working software and continuously improving the way I design, structure, and document applications.
 
-**Career direction:** JavaScript-focused frontend development, progressing toward full-stack engineering.
+**Current direction:** Full-stack web development, with a strong focus on JavaScript/TypeScript and backend engineering.
 
-## Current Focus
+## Technology Stack
+
+The languages below are the primary languages GitHub currently detects across my application repositories. The frameworks and tools are included because they appear in project source files or dependency manifests.
+
+### Programming Languages
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
+
+### Backend & Frameworks
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+
+### Database, ORM & Integrations
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Midtrans](https://img.shields.io/badge/Midtrans-0055A4?style=flat)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+
+### Developer Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Composer](https://img.shields.io/badge/Composer-885630?style=flat&logo=composer&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)
+
+---
+
+## Selected Projects
+
+A selection of applications and APIs I have independently built. Each repository links to its source code.
+
+### Backend & Full-Stack Applications
 
 <table>
   <tr>
-    <td width="50%">
-      <strong>Frontend foundations</strong><br/>
-      HTML · CSS · JavaScript
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Imamsaa/backend-realestate">Real Estate Backend API</a></h3>
+      <p>Backend service for real-estate listings, agent accounts, and property enquiries.</p>
+      <ul>
+        <li>Authentication with JWT and password hashing</li>
+        <li>Property creation, details, update, and deletion</li>
+        <li>Search filters, sorting, and pagination</li>
+        <li>Property image uploads with Cloudinary</li>
+      </ul>
+      <sub>TypeScript · Node.js · Express 5 · Prisma · MongoDB · Cloudinary</sub>
     </td>
-    <td width="50%">
-      <strong>Developer workflow</strong><br/>
-      Git · GitHub · problem solving
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Imamsaa/Donation-Website-With-Midtrans">Donation Website with Midtrans</a></h3>
+      <p>Donation website with an integrated payment flow for processing online donations.</p>
+      <ul>
+        <li>Donation and program data management</li>
+        <li>Midtrans Snap payment integration</li>
+        <li>Transaction notification handling</li>
+        <li>Donation status and total updates</li>
+      </ul>
+      <sub>PHP · CodeIgniter 4 · MySQL/MariaDB · Midtrans</sub>
     </td>
   </tr>
   <tr>
-    <td>
-      <strong>Learning next</strong><br/>
-      TypeScript · React · Next.js
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Imamsaa/Sosial-Media">Mini Social Media API</a></h3>
+      <p>REST API for core social-media interactions and messaging.</p>
+      <ul>
+        <li>User registration and login with JWT</li>
+        <li>Post creation, retrieval, update, and deletion</li>
+        <li>Comments and likes</li>
+        <li>Direct message endpoints</li>
+      </ul>
+      <sub>PHP · Laravel 12 · Eloquent · JWT · REST API</sub>
     </td>
-    <td>
-      <strong>Longer-term direction</strong><br/>
-      Node.js · APIs · PostgreSQL
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Imamsaa/Basic-Rest-API-With-MySQL">Basic REST API with MySQL</a></h3>
+      <p>A layered REST API for user data and file uploads.</p>
+      <ul>
+        <li>User CRUD endpoints</li>
+        <li>Controller, model, and route separation</li>
+        <li>MySQL connection pooling</li>
+        <li>Image upload handling with Multer</li>
+      </ul>
+      <sub>JavaScript · Node.js · Express 5 · MySQL · Multer</sub>
     </td>
   </tr>
 </table>
 
-## How I Approach Development
+### Frontend Applications
 
-- **User first:** understand the problem and the people using the product.
-- **Clear implementation:** break features into manageable steps and keep code understandable.
-- **Learn by building:** turn concepts into working projects, test them, and document what I learn.
+| Project | What I built | Stack |
+|---|---|---|
+| [React Portfolio Website](https://github.com/Imamsaa/reactjs-website-portfolio) | Portfolio pages, project detail routes, experience page, and navigation. | React, Vite, React Router |
+| [Pokémon Explorer](https://github.com/Imamsaa/ReactJS-Pokemon) | Pokémon listing from PokéAPI, pagination, loading state, and detail view. | React, JavaScript, REST API |
+| [Online Course Website](https://github.com/Imamsaa/website-sederhana-reactjs) | Responsive multi-section website for courses, tutors, partners, and contact. | React, Vite, HTML, CSS |
+| [React Todo List](https://github.com/Imamsaa/Todolist-ReactJS) | Task creation, completion status, task ordering, deletion, and local persistence. | React, JavaScript, localStorage |
 
-## Portfolio
+### In Progress
 
-I’m building a focused portfolio of independently implemented work. A project will be featured here when I can explain its architecture, important code, trade-offs, and setup—not just show that it runs.
+- [Contact Management RESTful API](https://github.com/Imamsaa/Contact-Management-RESTful-API) — early-stage API repository with initial Prisma and TypeScript configuration. I will move it into selected projects when the application source and setup documentation are available in the public repository.
 
 ---
 
-## 4-Month Learning Roadmap
+## Four-Month Learning Roadmap
 
-A practical learning target from frontend foundations to a deployable full-stack project. Every checkbox is intentionally left open until I have studied the topic, applied it, and can explain it.
+These are the skills I am deliberately working to strengthen. All checkboxes remain open until I have applied the topic in a project and can explain the implementation.
 
-### Month 1 — JavaScript, TypeScript & React Foundations
+### Month 1 — Strengthen JavaScript, TypeScript & React
 
-- [ ] Modern JavaScript: modules, closures, promises, async/await
-- [ ] TypeScript fundamentals and type-safe application code
+- [ ] Modern JavaScript: modules, closures, promises, and async/await
+- [ ] TypeScript types, interfaces, generics, and type narrowing
 - [ ] React hooks, component composition, and state management
-- [ ] React Router, forms, and reusable component patterns
-- [ ] Git workflow: branches, pull requests, and meaningful commits
+- [ ] Forms, validation, and reusable component patterns
+- [ ] Git branching, pull requests, and clean commit practices
 
-### Month 2 — Modern Frontend Development
+### Month 2 — Production-Ready Frontend
 
 - [ ] Next.js App Router and server/client components
-- [ ] Tailwind CSS for consistent, responsive interfaces
+- [ ] Tailwind CSS design systems and responsive layouts
 - [ ] API integration, loading states, and error handling
 - [ ] Authentication flows and protected routes
-- [ ] Accessibility, performance, and frontend best practices
+- [ ] Accessibility, performance, and frontend testing basics
 
 ### Month 3 — Backend & Database Engineering
 
-- [ ] Node.js and Express.js application architecture
-- [ ] REST API design, pagination, filtering, and validation
-- [ ] PostgreSQL fundamentals and relational data modeling
-- [ ] Prisma ORM, migrations, and database relationships
-- [ ] Authentication, authorization, and API security basics
+- [ ] Node.js and Express application architecture
+- [ ] REST API design, validation, pagination, and filtering
+- [ ] Relational database design and advanced SQL
+- [ ] PostgreSQL and Prisma migrations/relationships
+- [ ] Authentication, authorization, and API security
 
 ### Month 4 — Testing, Deployment & Portfolio
 
 - [ ] Unit and integration testing with Jest or Vitest
 - [ ] API testing with Supertest
 - [ ] Docker fundamentals and containerized development
-- [ ] GitHub Actions for basic CI/CD workflows
+- [ ] GitHub Actions and basic CI/CD workflows
 - [ ] Deploy a full-stack application with environment configuration
-- [ ] Write clear documentation and prepare a production-style portfolio project
+- [ ] Document and present one production-style portfolio project
 
-**End goal:** one independently understood, deployed full-stack application with authentication, role-based access, a relational database, tested API endpoints, a responsive interface, and clear documentation.
+**Four-month outcome:** a deployed full-stack application with authentication, role-based access, a well-structured database, tested APIs, responsive UI, and setup documentation.
 
 ---
 
 ## Contact
 
-<p>
-  <a href="https://www.linkedin.com/in/imamsaa/">LinkedIn</a> ·
-  <a href="https://github.com/Imamsaa">GitHub</a>
-</p>
+- GitHub: [@Imamsaa](https://github.com/Imamsaa)
+- LinkedIn: [linkedin.com/in/imamsaa](https://linkedin.com/in/imamsaa)
+- Location: Central Java, Indonesia
 
 <div align="center">
 
-*Building with purpose. Learning with consistency.*
+*Build useful things. Understand every line. Keep improving.*
 
 </div>
