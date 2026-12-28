@@ -1,44 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
-  <title id="title">Imam Safi'i — ICT Educator and Web Developer</title>
-  <desc id="desc">A dark navy developer profile banner with a subtle grid, abstract network nodes, and a concise professional headline.</desc>
+  <title id="title">Imam Safi'i — Web Developer</title>
+  <desc id="desc">A dark navy developer banner with a subtle grid and connected network nodes.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111c32"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#54d6c8"/>
-      <stop offset="1" stop-color="#7c9cff"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#8ba4c7" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#3dd6c5" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#3dd6c5" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111c32"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d6c8"/><stop offset="1" stop-color="#7c9cff"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8ba4c7" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#3dd6c5" stop-opacity=".20"/><stop offset="1" stop-color="#3dd6c5" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="1400" height="360" rx="28" fill="url(#bg)"/>
-  <rect width="1400" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1400" height="360" rx="28" fill="url(#bg)"/><rect width="1400" height="360" rx="28" fill="url(#grid)"/>
   <ellipse cx="1160" cy="160" rx="370" ry="250" fill="url(#glow)"/>
   <rect x="76" y="66" width="5" height="228" rx="2.5" fill="url(#accent)"/>
-  <text x="112" y="108" fill="#75d9ce" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="4">ICT EDUCATOR  /  WEB DEVELOPMENT</text>
+  <text x="112" y="108" fill="#75d9ce" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="4">WEB DEVELOPER  /  ICT EDUCATOR</text>
   <text x="108" y="188" fill="#f3f7ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="-1.5">IMAM SAFI'I</text>
-  <text x="112" y="236" fill="#c1cde0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25">Turning real learning needs into useful digital experiences.</text>
-  <text x="112" y="284" fill="#8295b4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1">HTML  ·  CSS  ·  JAVASCRIPT  ·  BUILDING TOWARD FULL-STACK</text>
-  <g fill="none" stroke="url(#accent)" stroke-opacity=".72" stroke-width="2.2">
-    <path d="M1000 82L1114 130L1234 82L1320 148L1210 226L1086 202L1000 274"/>
-    <path d="M1114 130L1086 202L1210 226L1234 82"/>
-    <path d="M1000 82L1086 202M1234 82L1320 148"/>
-  </g>
-  <g fill="#0b1220" stroke="#65d7cb" stroke-width="3">
-    <circle cx="1000" cy="82" r="8"/><circle cx="1114" cy="130" r="8"/>
-    <circle cx="1234" cy="82" r="8"/><circle cx="1320" cy="148" r="8"/>
-    <circle cx="1210" cy="226" r="8"/><circle cx="1086" cy="202" r="8"/>
-    <circle cx="1000" cy="274" r="8"/>
-  </g>
-  <g transform="translate(1162 170)" fill="#e8f2ff" opacity=".9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="37" font-weight="600">
-    <text x="-19" y="13">&lt;/&gt;</text>
-  </g>
+  <text x="112" y="236" fill="#c1cde0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25">Building web applications, APIs, and digital products.</text>
+  <text x="112" y="284" fill="#8295b4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1">PHP  ·  JAVASCRIPT  ·  TYPESCRIPT  ·  REACT  ·  NODE.JS</text>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".72" stroke-width="2.2"><path d="M1000 82L1114 130L1234 82L1320 148L1210 226L1086 202L1000 274"/><path d="M1114 130L1086 202L1210 226L1234 82"/><path d="M1000 82L1086 202M1234 82L1320 148"/></g>
+  <g fill="#0b1220" stroke="#65d7cb" stroke-width="3"><circle cx="1000" cy="82" r="8"/><circle cx="1114" cy="130" r="8"/><circle cx="1234" cy="82" r="8"/><circle cx="1320" cy="148" r="8"/><circle cx="1210" cy="226" r="8"/><circle cx="1086" cy="202" r="8"/><circle cx="1000" cy="274" r="8"/></g>
+  <g transform="translate(1162 170)" fill="#e8f2ff" opacity=".9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="37" font-weight="600"><text x="-19" y="13">&lt;/&gt;</text></g>
   <rect x="1" y="1" width="1398" height="358" rx="27" fill="none" stroke="#8499bb" stroke-opacity=".18"/>
 </svg>
