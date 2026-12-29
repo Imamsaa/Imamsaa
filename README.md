@@ -26,7 +26,7 @@ My current focus is strengthening production-grade engineering: application secu
 
 I am also building my understanding of AI-powered application development, from API integration to the engineering practices behind reliable LLM-based features.
 
-**Currently expanding:** Next.js, Laravel, software testing, performance and scalability engineering, and AI application engineering.
+**Currently expanding:** Next.js, Laravel, software testing, SEO, performance and scalability engineering, and AI application engineering.
 
 ## Technology Stack
 
@@ -169,6 +169,17 @@ I already build full-stack applications with MERN and MEVN. My next step is to d
 - [ ] React component testing with React Testing Library
 - [ ] End-to-end testing with Playwright
 - [ ] Regression and smoke testing; build a practical test strategy for projects
+
+### Learn: SEO engineering
+
+- [ ] SEO fundamentals: crawling, indexing, ranking, and search intent
+- [ ] On-page SEO: titles, meta descriptions, headings, internal links, and content structure
+- [ ] Technical SEO: robots.txt, XML sitemaps, canonical URLs, redirects, and crawlability
+- [ ] Structured data and Schema.org markup
+- [ ] Social metadata: Open Graph and Twitter/X cards
+- [ ] JavaScript SEO: rendering, SSR/SSG considerations, and ensuring important content is indexable
+- [ ] Search Console: sitemap submission, indexing reports, and diagnosing search visibility issues
+- [ ] SEO audits: broken links, duplicate content, metadata issues, and Core Web Vitals
 
 ### Learn: performance engineering
 
