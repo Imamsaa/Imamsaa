@@ -22,9 +22,11 @@ I can build full-stack applications with both the **MERN stack (MongoDB, Express
 
 **CodeIgniter 4** was the first framework I learned and is a framework I know and have used in projects, although I use it less frequently now. I also have experience with Laravel, which I am still deepening.
 
-My current focus is turning these skills into stronger portfolio projects and improving the engineering practices behind them: application security, automated testing, API documentation, deployment, CI/CD, and maintainability.
+My current focus is strengthening production-grade engineering: application security, automated testing, database design, performance, scalability, deployment, and maintainability. I have previously worked with unit testing using Jest and Babel-Jest and am refreshing that knowledge while expanding into integration and end-to-end testing.
 
-**Currently expanding:** Next.js and Laravel.
+I am also building my understanding of AI-powered application development, from API integration to the engineering practices behind reliable LLM-based features.
+
+**Currently expanding:** Next.js, Laravel, software testing, performance and scalability engineering, and AI application engineering.
 
 ## Technology Stack
 
@@ -152,20 +154,64 @@ A selection of applications and APIs I have built independently. These repositor
 
 ## Current Engineering Focus
 
-I already work with both MERN and MEVN for full-stack application development. My next step is not to relearn those stacks, but to strengthen the quality and completeness of the applications I build.
+I already build full-stack applications with MERN and MEVN. My next step is to demonstrate stronger production engineering through complete, measurable projects rather than relearning the stacks from scratch.
+
+### Refresh and consolidate
+
+- [ ] Refresh unit testing with Jest: test structure, matchers, setup/teardown, mocks, asynchronous tests, error cases, and coverage
+- [ ] Refresh Babel-Jest configuration and understand its role as Jest's Babel transformer
+- [ ] Revisit frontend build output: bundling and minification are already handled by modern build tools; learn to inspect and improve the resulting bundles
+
+### Learn: testing and quality
+
+- [ ] Integration testing: verify interactions between modules, services, and databases
+- [ ] Automated API testing: validate endpoints, authentication, authorization, status codes, validation, and error responses
+- [ ] React component testing with React Testing Library
+- [ ] End-to-end testing with Playwright
+- [ ] Regression and smoke testing; build a practical test strategy for projects
+
+### Learn: performance engineering
+
+- [ ] Performance fundamentals: latency, throughput, bottlenecks, and measurable baselines
+- [ ] Frontend optimization: code splitting, lazy loading, tree shaking, rendering optimization, and image optimization
+- [ ] Browser and network analysis: Chrome DevTools, Lighthouse, caching, compression, and request optimization
+- [ ] Backend profiling: Node.js CPU and memory profiling, event-loop awareness, and memory-leak diagnosis
+- [ ] Database performance: query analysis, indexing, and efficient data retrieval
+- [ ] Performance testing: load, stress, spike, and soak testing with tools such as k6
+
+### Learn: scalability and system design
+
+- [ ] Database scaling concepts: indexing, query optimization, connection pooling, replication, partitioning, and sharding
+- [ ] Caching strategies and Redis
+- [ ] Stateless backend design and session management
+- [ ] Background jobs, asynchronous processing, and message queues
+- [ ] Docker, reverse proxies, Nginx, and load balancing
+- [ ] Horizontal and vertical scaling, cloud auto scaling, and infrastructure fundamentals
+- [ ] Monitoring, observability, and distributed-systems fundamentals
+
+### Develop: AI application engineering
+
+- [ ] AI API integration and model selection
+- [ ] Prompt design, structured outputs, streaming, and tool/function calling
+- [ ] Multimodal AI and practical AI feature integration
+- [ ] Embeddings, vector search, vector databases, and RAG
+- [ ] AI evaluation, retrieval quality, and output reliability
+- [ ] Guardrails, prompt-injection defense, privacy, and AI security
+- [ ] Cost and latency monitoring; understand agent workflows and fine-tuning as advanced topics
+
+### Continue strengthening
 
 - [ ] Application security: authorization, validation, rate limiting, secure session/cookie handling, and safe configuration
-- [ ] Automated testing: unit, integration, and end-to-end coverage
 - [ ] API and project documentation: OpenAPI/Swagger, setup instructions, architecture notes, and clear examples
-- [ ] Database engineering: schema design, indexing, migrations, and transaction strategies
+- [ ] Database engineering: schema design, migrations, and transaction strategies
 - [ ] Delivery workflow: Docker, GitHub Actions, CI/CD, and production deployment
 - [ ] Operations: structured logging, error tracking, monitoring, and maintenance
-- [ ] Next.js: become comfortable with App Router, server/client components, and data fetching
-- [ ] Laravel: deepen framework conventions, architecture, and testing
+- [ ] Next.js: App Router, server/client components, and data fetching
+- [ ] Laravel: framework conventions, architecture, and testing
 
-I only mark a skill as completed when I can demonstrate it in working code—not simply because I have followed a tutorial or installed a package.
+I distinguish between having used a tool, understanding its concepts, and being able to implement and verify a solution independently. I only mark a skill as complete when I can demonstrate it in working code.
 
-**Next portfolio outcome:** complete and publish a full-stack application with authentication and authorization, a well-designed database, tested APIs, a responsive UI, secure production configuration, and clear technical documentation.
+**Next portfolio outcome:** finish and publish a production-minded full-stack application with secure authentication and authorization, a well-designed database, meaningful automated tests, measurable performance, deployment automation, and clear technical documentation. After that, build a focused AI-powered application that demonstrates reliable AI integration rather than a thin API wrapper.
 
 > My priority is to demonstrate reliable engineering through complete projects, not to collect technology badges.
 
