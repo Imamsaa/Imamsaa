@@ -141,42 +141,49 @@ A selection of applications and APIs I have independently built. Each repository
 
 ## Four-Month Learning Roadmap
 
-These are the skills I am deliberately working to strengthen. All checkboxes remain open until I have applied the topic in a project and can explain the implementation.
+I track this roadmap against implementation evidence in my repositories—not simply whether a package was installed or a tutorial was followed.
 
-### Month 1 — Strengthen JavaScript, TypeScript & React
+**Verified progress: 10 of 24 learning outcomes completed.**
 
-- [ ] Modern JavaScript: modules, closures, promises, and async/await
-- [ ] TypeScript types, interfaces, generics, and type narrowing
-- [ ] React hooks, component composition, and state management
-- [ ] Forms, validation, and reusable component patterns
-- [ ] Git branching, pull requests, and clean commit practices
+### Month 1 — JavaScript, TypeScript & React Foundations
 
-### Month 2 — Production-Ready Frontend
+- [x] Use JavaScript modules, promises, and async/await in applications
+- [x] Apply TypeScript fundamentals: annotations, interfaces, and typed Express handlers
+- [ ] Practice TypeScript generics, type narrowing, and advanced type modeling
+- [x] Build React components with hooks, props, state, and effects
+- [x] Create reusable React components and handle forms with basic validation
+- [ ] Use Git branches, pull requests, and a consistent collaborative workflow
 
-- [ ] Next.js App Router and server/client components
-- [ ] Tailwind CSS design systems and responsive layouts
-- [ ] API integration, loading states, and error handling
-- [ ] Authentication flows and protected routes
-- [ ] Accessibility, performance, and frontend testing basics
+### Month 2 — Modern Frontend Development
+
+- [ ] Build applications with Next.js App Router and server/client components
+- [ ] Create responsive interfaces and reusable design systems with Tailwind CSS
+- [x] Integrate third-party REST APIs and fetch asynchronous data in a frontend
+- [ ] Handle loading, error, empty, and retry states consistently
+- [x] Implement authentication flows with JWT and protected API endpoints
+- [ ] Improve accessibility, frontend performance, and frontend testing
 
 ### Month 3 — Backend & Database Engineering
 
-- [ ] Node.js and Express application architecture
-- [ ] REST API design, validation, pagination, and filtering
-- [ ] Relational database design and advanced SQL
-- [ ] PostgreSQL and Prisma migrations/relationships
-- [ ] Authentication, authorization, and API security
+- [x] Structure Node.js and Express applications with routes, controllers, and middleware
+- [x] Build REST APIs with CRUD operations, validation, filtering, sorting, and pagination
+- [ ] Strengthen relational database design and advanced SQL queries
+- [x] Connect applications to MySQL and MongoDB
+- [x] Define application models and relationships using Prisma
+- [ ] Practice database migrations, indexing, and transaction strategies
 
 ### Month 4 — Testing, Deployment & Portfolio
 
-- [ ] Unit and integration testing with Jest or Vitest
-- [ ] API testing with Supertest
-- [ ] Docker fundamentals and containerized development
-- [ ] GitHub Actions and basic CI/CD workflows
-- [ ] Deploy a full-stack application with environment configuration
-- [ ] Document and present one production-style portfolio project
+- [ ] Write and run unit and integration tests with Jest, Vitest, or PHPUnit
+- [ ] Build API tests with Supertest
+- [ ] Use Docker for local development and deployment
+- [ ] Set up GitHub Actions and basic CI/CD workflows
+- [ ] Deploy a full-stack application with secure production configuration
+- [ ] Publish a complete portfolio project with clear setup and technical documentation
 
-**Four-month outcome:** a deployed full-stack application with authentication, role-based access, a well-structured database, tested APIs, responsive UI, and setup documentation.
+**Four-month outcome:** one independently implemented, deployed full-stack application with authentication, authorization, a well-structured database, tested APIs, responsive UI, and clear documentation.
+
+> A checked item means I have applied it in code that is visible in my repositories. It does not automatically mean expert-level mastery; I will keep improving these skills through more demanding projects.
 
 ---
 
