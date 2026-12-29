@@ -16,15 +16,17 @@
 
 ## About
 
-I'm **Imam Safi'i**, an ICT educator and web developer from Central Java, Indonesia. I build web applications and APIs, with hands-on projects across PHP, JavaScript, and TypeScript.
+I'm **Imam Safi'i**, an ICT educator and full-stack web developer from Central Java, Indonesia.
 
-My work covers frontend interfaces, backend services, database integration, authentication, and third-party services. I enjoy turning practical requirements into working software and continuously improving the way I design, structure, and document applications.
+I can build full-stack applications with both the **MERN stack (MongoDB, Express, React, Node.js)** and the **MEVN stack (MongoDB, Express, Vue, Node.js)**. My experience also includes PHP-based applications, REST APIs, authentication, database integration, and third-party services.
 
-**Current direction:** Full-stack web development, with a strong focus on JavaScript/TypeScript and backend engineering.
+My current focus is turning these skills into stronger portfolio projects and improving the engineering practices behind them: application security, automated testing, API documentation, deployment, CI/CD, and maintainability.
+
+**Currently expanding:** Next.js and Laravel.
 
 ## Technology Stack
 
-GitHub currently identifies **PHP, JavaScript, and TypeScript** as the primary languages across my application repositories. HTML, CSS, and SQL also appear in the project code. Frameworks and tools are listed because they appear in source files or dependency manifests.
+My main application-development experience is across the JavaScript ecosystem (React, Vue, Node.js, and Express) and PHP. The tools below reflect technologies I have used in projects; listing a technology does not imply expert-level mastery.
 
 ### Programming Languages
 
@@ -38,6 +40,7 @@ GitHub currently identifies **PHP, JavaScript, and TypeScript** as the primary l
 ### Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
@@ -73,7 +76,7 @@ GitHub currently identifies **PHP, JavaScript, and TypeScript** as the primary l
 
 ## Selected Projects
 
-A selection of applications and APIs I have independently built. Each repository links to its source code.
+A selection of applications and APIs I have built independently. These repositories show parts of my practical work; some projects are still being developed and are labelled accordingly.
 
 ### Backend & Full-Stack Applications
 
@@ -145,11 +148,20 @@ A selection of applications and APIs I have independently built. Each repository
 
 ---
 
-## Four-Month Learning Roadmap
+## Current Engineering Focus
 
-I track this roadmap against implementation evidence in my repositories—not simply whether a package was installed or a tutorial was followed.
+I already work with both MERN and MEVN for full-stack application development. My next step is not to relearn those stacks, but to strengthen the quality and completeness of the applications I build.
 
-**Verified progress: 10 of 24 learning outcomes completed.**
+- [ ] Application security: authorization, validation, rate limiting, secure session/cookie handling, and safe configuration
+- [ ] Automated testing: unit, integration, and end-to-end coverage
+- [ ] API and project documentation: OpenAPI/Swagger, setup instructions, architecture notes, and clear examples
+- [ ] Database engineering: schema design, indexing, migrations, and transaction strategies
+- [ ] Delivery workflow: Docker, GitHub Actions, CI/CD, and production deployment
+- [ ] Operations: structured logging, error tracking, monitoring, and maintenance
+- [ ] Next.js: become comfortable with App Router, server/client components, and data fetching
+- [ ] Laravel: deepen framework conventions, architecture, and testing
+
+I only mark a skill as completed when I can demonstrate it in working code—not simply because I have followed a tutorial or installed a package.
 
 ### Month 1 — JavaScript, TypeScript & React Foundations
 
@@ -187,9 +199,9 @@ I track this roadmap against implementation evidence in my repositories—not si
 - [ ] Deploy a full-stack application with secure production configuration
 - [ ] Publish a complete portfolio project with clear setup and technical documentation
 
-**Four-month outcome:** one independently implemented, deployed full-stack application with authentication, authorization, a well-structured database, tested APIs, responsive UI, and clear documentation.
+**Next portfolio outcome:** complete and publish a full-stack application with authentication and authorization, a well-designed database, tested APIs, a responsive UI, secure production configuration, and clear technical documentation.
 
-> A checked item means I have applied it in code that is visible in my repositories. It does not automatically mean expert-level mastery; I will keep improving these skills through more demanding projects.
+> My priority is to demonstrate reliable engineering through complete projects, not to collect technology badges.
 
 ---
 
