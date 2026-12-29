@@ -6,7 +6,7 @@
   <a href="#about">About</a> ·
   <a href="#technology-stack">Technology Stack</a> ·
   <a href="#selected-projects">Projects</a> ·
-  <a href="#four-month-learning-roadmap">Learning Roadmap</a> ·
+  <a href="#current-engineering-focus">Engineering Focus</a> ·
   <a href="#contact">Contact</a>
 </p>
 
@@ -19,6 +19,8 @@
 I'm **Imam Safi'i**, an ICT educator and full-stack web developer from Central Java, Indonesia.
 
 I can build full-stack applications with both the **MERN stack (MongoDB, Express, React, Node.js)** and the **MEVN stack (MongoDB, Express, Vue, Node.js)**. My experience also includes PHP-based applications, REST APIs, authentication, database integration, and third-party services.
+
+**CodeIgniter 4** was the first framework I learned and is a framework I know and have used in projects, although I use it less frequently now. I also have experience with Laravel, which I am still deepening.
 
 My current focus is turning these skills into stronger portfolio projects and improving the engineering practices behind them: application security, automated testing, API documentation, deployment, CI/CD, and maintainability.
 
@@ -54,7 +56,7 @@ My main application-development experience is across the JavaScript ecosystem (R
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![CodeIgniter_4](https://img.shields.io/badge/CodeIgniter_4-EF4223?style=flat&logo=codeigniter&logoColor=white)
 
 ### Database, ORM & Integrations
 
@@ -162,42 +164,6 @@ I already work with both MERN and MEVN for full-stack application development. M
 - [ ] Laravel: deepen framework conventions, architecture, and testing
 
 I only mark a skill as completed when I can demonstrate it in working code—not simply because I have followed a tutorial or installed a package.
-
-### Month 1 — JavaScript, TypeScript & React Foundations
-
-- [x] Use JavaScript modules, promises, and async/await in applications
-- [x] Apply TypeScript fundamentals: annotations, interfaces, and typed Express handlers
-- [ ] Practice TypeScript generics, type narrowing, and advanced type modeling
-- [x] Build React components with hooks, props, state, and effects
-- [x] Create reusable React components and handle forms with basic validation
-- [ ] Use Git branches, pull requests, and a consistent collaborative workflow
-
-### Month 2 — Modern Frontend Development
-
-- [ ] Build applications with Next.js App Router and server/client components
-- [ ] Create responsive interfaces and reusable design systems with Tailwind CSS
-- [x] Integrate third-party REST APIs and fetch asynchronous data in a frontend
-- [ ] Handle loading, error, empty, and retry states consistently
-- [x] Implement authentication flows with JWT and protected API endpoints
-- [ ] Improve accessibility, frontend performance, and frontend testing
-
-### Month 3 — Backend & Database Engineering
-
-- [x] Structure Node.js and Express applications with routes, controllers, and middleware
-- [x] Build REST APIs with CRUD operations, validation, filtering, sorting, and pagination
-- [ ] Strengthen relational database design and advanced SQL queries
-- [x] Connect applications to MySQL and MongoDB
-- [x] Define application models and relationships using Prisma
-- [ ] Practice database migrations, indexing, and transaction strategies
-
-### Month 4 — Testing, Deployment & Portfolio
-
-- [ ] Write and run unit and integration tests with Jest, Vitest, or PHPUnit
-- [ ] Build API tests with Supertest
-- [ ] Use Docker for local development and deployment
-- [ ] Set up GitHub Actions and basic CI/CD workflows
-- [ ] Deploy a full-stack application with secure production configuration
-- [ ] Publish a complete portfolio project with clear setup and technical documentation
 
 **Next portfolio outcome:** complete and publish a full-stack application with authentication and authorization, a well-designed database, tested APIs, a responsive UI, secure production configuration, and clear technical documentation.
 
