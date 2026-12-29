@@ -167,6 +167,28 @@ I already build full-stack applications with MERN and MEVN. My next step is to d
 - [ ] End-to-end testing with Playwright
 - [ ] Regression and smoke testing; build a practical test strategy for projects
 
+### Learn: real-time communication
+
+- [ ] WebSocket fundamentals: persistent connections, handshake, and bidirectional communication
+- [ ] Browser WebSocket API and Node.js WebSocket server implementation
+- [ ] Socket.IO: events, rooms, namespaces, and broadcasting
+- [ ] Real-time authentication and authorization; validate messages and control access to rooms
+- [ ] Connection lifecycle: heartbeat, reconnection, error handling, and graceful disconnects
+- [ ] Server-Sent Events (SSE) and when to choose SSE versus WebSocket
+- [ ] Pub/Sub messaging and Redis adapter for multi-instance real-time applications
+- [ ] Build a real-time notification or student-progress update feature and test it under concurrent connections
+
+### Explore: Web3 engineering (optional specialization)
+
+- [ ] Blockchain fundamentals: blocks, transactions, consensus, wallets, and gas
+- [ ] Ethereum and EVM fundamentals
+- [ ] Solidity: smart contract syntax, state, events, and contract interaction
+- [ ] Smart contract development and testing with Hardhat or Foundry
+- [ ] Wallet connection and signing flows with MetaMask
+- [ ] Integrate smart contracts into a frontend using Viem or Ethers.js and Wagmi
+- [ ] Smart contract security: access control, reentrancy, input validation, and common vulnerability patterns
+- [ ] Build a small dApp, such as a voting app or verifiable certificate prototype
+
 ### Learn: SEO engineering
 
 - [ ] SEO fundamentals: crawling, indexing, ranking, and search intent
