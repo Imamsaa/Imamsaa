@@ -20,8 +20,6 @@ I'm **Imam Safi'i**, an ICT educator and full-stack web developer from Central J
 
 I can build full-stack applications with both the **MERN stack (MongoDB, Express, React, Node.js)** and the **MEVN stack (MongoDB, Express, Vue, Node.js)**. My experience also includes PHP-based applications, REST APIs, authentication, database integration, and third-party services.
 
-**CodeIgniter 4** was the first framework I learned and is a framework I know and have used in projects, although I use it less frequently now. I also have experience with Laravel, which I am still deepening.
-
 My current focus is strengthening production-grade engineering: application security, automated testing, database design, performance, scalability, deployment, and maintainability. I have previously worked with unit testing using Jest and Babel-Jest and am refreshing that knowledge while expanding into integration and end-to-end testing.
 
 I am also building my understanding of AI-powered application development, from API integration to the engineering practices behind reliable LLM-based features.
@@ -58,7 +56,6 @@ My main application-development experience is across the JavaScript ecosystem (R
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![CodeIgniter_4](https://img.shields.io/badge/CodeIgniter_4-EF4223?style=flat&logo=codeigniter&logoColor=white)
 
 ### Database, ORM & Integrations
 
