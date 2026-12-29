@@ -41,6 +41,10 @@ GitHub currently identifies **PHP, JavaScript, and TypeScript** as the primary l
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white)
+![Lenis](https://img.shields.io/badge/Lenis-Smooth_Scroll-111111?style=flat)
 
 ### Backend & Frameworks
 
@@ -135,6 +139,8 @@ A selection of applications and APIs I have independently built. Each repository
 
 ### In Progress
 
+- [Frontend Real Estate](https://github.com/Imamsaa/frontend-realestate) — React and TypeScript frontend for a real-estate application. Current implementation includes public page routing and layout, an Axios API client, typed property response models, TanStack Query data fetching, and an API-backed property gallery. Property listing/detail workflows, complete form submission, automated tests, deployment, and production documentation are still in progress.
+  <sub>React 19 · TypeScript · Vite · Tailwind CSS 4 · React Router · Axios · TanStack Query · Framer Motion · Lenis</sub>
 - [Contact Management RESTful API](https://github.com/Imamsaa/Contact-Management-RESTful-API) — early-stage API repository with initial Prisma and TypeScript configuration. I will move it into selected projects when the application source and setup documentation are available in the public repository.
 
 ---
