@@ -24,7 +24,7 @@ My current focus is strengthening production-grade engineering: application secu
 
 I am also building my understanding of AI-powered application development, from API integration to the engineering practices behind reliable LLM-based features.
 
-**Currently expanding:** Next.js, Laravel, software testing, SEO, performance and scalability engineering, and AI application engineering.
+**Currently expanding:** Next.js App Router and its rendering/caching model, Laravel, software testing, SEO, performance and scalability engineering, and AI application engineering.
 
 ## Technology Stack
 
@@ -56,6 +56,7 @@ My main application-development experience is across the JavaScript ecosystem (R
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
 ### Database, ORM & Integrations
 
@@ -140,6 +141,24 @@ A selection of applications and APIs I have built independently. These repositor
 | [Pokémon Explorer](https://github.com/Imamsaa/ReactJS-Pokemon) | Pokémon listing from PokéAPI, pagination, loading state, and detail view. | React, JavaScript, REST API |
 | [Online Course Website](https://github.com/Imamsaa/website-sederhana-reactjs) | Responsive multi-section website for courses, tutors, partners, and contact. | React, Vite, HTML, CSS |
 | [React Todo List](https://github.com/Imamsaa/Todolist-ReactJS) | Task creation, completion status, task ordering, deletion, and local persistence. | React, JavaScript, localStorage |
+
+### Learning & Practice Projects
+
+#### [Next.js News — App Router Practice](https://github.com/Imamsaa/belajar-nextjs)
+
+A small news/blog application built while learning the Next.js App Router. It consumes the JSONPlaceholder REST API and separates API access, shared UI components, and TypeScript post models.
+
+- Async Server Components for the home page, post listing, and dynamic post detail route
+- REST API data fetching for latest posts, all posts, and individual post details
+- Next.js caching practice with `"use cache"` and `cacheLife("hours")`
+- Client-side theme switcher with preference stored in `localStorage`
+- Shared navigation, footer, and reusable post-list component
+
+<sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · App Router</sub>
+
+<sub>Status: learning project. It currently uses a placeholder API and is not presented as a production-ready application.</sub>
+
+---
 
 ### In Progress
 
@@ -236,7 +255,7 @@ I already build full-stack applications with MERN and MEVN. My next step is to d
 - [ ] Database engineering: schema design, migrations, and transaction strategies
 - [ ] Delivery workflow: Docker, GitHub Actions, CI/CD, and production deployment
 - [ ] Operations: structured logging, error tracking, monitoring, and maintenance
-- [ ] Next.js: App Router, server/client components, and data fetching
+- [ ] Strengthen Next.js production patterns: Suspense and loading/error states, cache revalidation, route-parameter validation, metadata, automated tests, and deployment
 - [ ] Laravel: framework conventions, architecture, and testing
 
 I distinguish between having used a tool, understanding its concepts, and being able to implement and verify a solution independently. I only mark a skill as complete when I can demonstrate it in working code.
